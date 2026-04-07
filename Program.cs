@@ -10,8 +10,8 @@
             Console.WriteLine("Enter the first number: ");
             double num1 = Convert.ToDouble(Console.ReadLine());
 
-            Console.WriteLine("Choose an operator (+, -, *, /, %): ");
-            Console.WriteLine("Advance: ^ (power), s (square root)");
+            Console.WriteLine("Choose an operator (+, -, *, /): ");
+            Console.WriteLine("Advance: ^ (power), % (modulus), s (square)");
             string? operation = Console.ReadLine();
 
             Console.WriteLine("Enter the second number: ");
